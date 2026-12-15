@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+denali/
+denali-data/
+link.txt
+*.tar.gz
