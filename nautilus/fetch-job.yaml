@@ -1,0 +1,50 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: dn-fetch
+spec:
+  backoffLimit: 4
+  template:
+    spec:
+      restartPolicy: Never
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: medialab
+        - name: archive
+          persistentVolumeClaim:
+            claimName: denali
+      containers:
+        - name: run
+          image: pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime
+          workingDir: /data/denali-ceiling
+          command: ["/bin/bash", "-lc"]
+          args:
+            - |
+              set -uo pipefail
+              echo "node $NODE"
+              df -h /data /archive | tail -2
+              pip install -q scikit-learn
+              mkdir -p denali/assets
+              python -c "import urllib.request; urllib.request.urlretrieve('https://raw.githubusercontent.com/NikhilBehari/denali/098416a8a237afe07496bfbd41bb3f6c7ef4039c/assets/tag1_positions.json', 'denali/assets/tag1_positions.json')" || exit 1
+              python fetch.py --url "$(cat link.txt)" --sha256 7dcc09cb852cc5ce83543fb86df25f754021c2f433a3defc229259ceac9a3f01 --store /archive || exit 1
+              du -sh denali-data
+              python data.py || echo "packing failed"
+              ls -la data
+          env:
+            - name: NODE
+              valueFrom:
+                fieldRef:
+                  fieldPath: spec.nodeName
+          resources:
+            requests:
+              memory: "4Gi"
+              cpu: "1"
+            limits:
+              memory: "4800Mi"
+              cpu: "1200m"
+          volumeMounts:
+            - name: data
+              mountPath: /data
+            - name: archive
+              mountPath: /archive

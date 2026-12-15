@@ -1,0 +1,63 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: dn-learn
+spec:
+  backoffLimit: 4
+  template:
+    spec:
+      restartPolicy: Never
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+              - matchExpressions:
+                  - key: nvidia.com/gpu.product
+                    operator: In
+                    values:
+                      - NVIDIA-GeForce-RTX-3090
+                      - NVIDIA-GeForce-RTX-3090-Ti
+                      - NVIDIA-GeForce-RTX-4090
+                      - NVIDIA-A10
+                      - NVIDIA-L4
+                  - key: kubernetes.io/hostname
+                    operator: NotIn
+                    values:
+                      - hcc-nrp-shor-c6017.unl.edu
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: medialab
+      containers:
+        - name: run
+          image: pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime
+          workingDir: /data/denali-ceiling
+          command: ["/bin/bash", "-lc"]
+          args:
+            - |
+              set -uo pipefail
+              echo "node $NODE, $(nvidia-smi --query-gpu=name,memory.total --format=csv,noheader)"
+              pip install -q scikit-learn
+              ls -la data || exit 1
+              mkdir -p trial && cp results/theirs.json trial/
+              python learn.py --epochs 2 --seeds 1 --limit 2000 --out trial || exit 1
+              echo "trial run passed"
+              python learn.py || exit 1
+              ls -la results
+          env:
+            - name: NODE
+              valueFrom:
+                fieldRef:
+                  fieldPath: spec.nodeName
+          resources:
+            requests:
+              memory: "6Gi"
+              cpu: "2"
+              nvidia.com/gpu: 1
+            limits:
+              memory: "7200Mi"
+              cpu: "2400m"
+              nvidia.com/gpu: 1
+          volumeMounts:
+            - name: data
+              mountPath: /data
