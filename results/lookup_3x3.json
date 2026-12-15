@@ -1,0 +1,660 @@
+{
+ "grid": "3x3",
+ "captures": 36000,
+ "scenes": 12000,
+ "nearest": 10,
+ "splits": {
+  "at random, the split for location": {
+   "train": 25200,
+   "test": 10800,
+   "twin_in_train": 0.9063888888888889,
+   "always_the_middle": {
+    "rmse": 0.1043955787712166,
+    "mae": 0.09072581059154881
+   },
+   "nearest_known_place": {
+    "rmse": 0.0,
+    "mae": 0.0
+   },
+   "theirs": {
+    "location": {
+     "rmse": 0.045629561605136135,
+     "mae": 0.032371682480529504,
+     "train_rmse": 0.045699656626866064
+    }
+   },
+   "whole histogram": {
+    "directions": 31,
+    "location": {
+     "rmse": 0.034782220609354944,
+     "mae": 0.024655636612538865
+    },
+    "location_from_one": {
+     "rmse": 0.04810599390077771,
+     "mae": 0.028906549743504505
+    },
+    "object": 0.5112962962962962,
+    "size": 0.9510185185185185,
+    "same_scan": 0.5188888888888888
+   },
+   "before the pulse": {
+    "directions": 11,
+    "location": {
+     "rmse": 0.08044716093399207,
+     "mae": 0.06436923372598488
+    },
+    "location_from_one": {
+     "rmse": 0.10954177119217857,
+     "mae": 0.08318955910680455
+    },
+    "object": 0.23083333333333333,
+    "size": 0.6492592592592593,
+    "same_scan": 0.16490740740740742
+   },
+   "the direct return": {
+    "directions": 14,
+    "location": {
+     "rmse": 0.0849911345910776,
+     "mae": 0.06926776738016885
+    },
+    "location_from_one": {
+     "rmse": 0.11476789563861035,
+     "mae": 0.08804810160552905
+    },
+    "object": 0.4100925925925926,
+    "size": 0.8328703703703704,
+    "same_scan": 0.33574074074074073
+   },
+   "up to bin 69": {
+    "directions": 17,
+    "location": {
+     "rmse": 0.07357706868959944,
+     "mae": 0.05873897325936533
+    },
+    "location_from_one": {
+     "rmse": 0.0997827587282881,
+     "mae": 0.07388606822220503
+    },
+    "object": 0.5488888888888889,
+    "size": 0.862037037037037,
+    "same_scan": 0.4666666666666667
+   },
+   "after the pulse": {
+    "directions": 24,
+    "location": {
+     "rmse": 0.038439283570464736,
+     "mae": 0.026574447172806527
+    },
+    "location_from_one": {
+     "rmse": 0.05411337809421855,
+     "mae": 0.03252215164687601
+    },
+    "object": 0.1937962962962963,
+    "size": 0.9198148148148149,
+    "same_scan": 0.21824074074074074
+   }
+  },
+  "at random, the split for object": {
+   "train": 25200,
+   "test": 10800,
+   "twin_in_train": 0.905,
+   "always_the_middle": {
+    "rmse": 0.10456257178467798,
+    "mae": 0.09084899725433594
+   },
+   "nearest_known_place": {
+    "rmse": 0.0,
+    "mae": 0.0
+   },
+   "theirs": {
+    "object": {
+     "top1": 0.3876851851851852,
+     "train_top1": 0.6109523809523809
+    }
+   },
+   "whole histogram": {
+    "directions": 29,
+    "location": {
+     "rmse": 0.03587327214691743,
+     "mae": 0.025329900433267577
+    },
+    "location_from_one": {
+     "rmse": 0.049158598274383083,
+     "mae": 0.02946689518101163
+    },
+    "object": 0.4723148148148148,
+    "size": 0.9455555555555556,
+    "same_scan": 0.49018518518518517
+   },
+   "before the pulse": {
+    "directions": 10,
+    "location": {
+     "rmse": 0.08034814979509063,
+     "mae": 0.06439288636182536
+    },
+    "location_from_one": {
+     "rmse": 0.10897616537144837,
+     "mae": 0.0827856655613016
+    },
+    "object": 0.2325925925925926,
+    "size": 0.6514814814814814,
+    "same_scan": 0.1662962962962963
+   },
+   "the direct return": {
+    "directions": 14,
+    "location": {
+     "rmse": 0.08619065363838262,
+     "mae": 0.0704861625630613
+    },
+    "location_from_one": {
+     "rmse": 0.11600022065012174,
+     "mae": 0.08894348930754495
+    },
+    "object": 0.4148148148148148,
+    "size": 0.8439814814814814,
+    "same_scan": 0.3489814814814815
+   },
+   "up to bin 69": {
+    "directions": 16,
+    "location": {
+     "rmse": 0.07489087062571609,
+     "mae": 0.05983133875437821
+    },
+    "location_from_one": {
+     "rmse": 0.10044010323557385,
+     "mae": 0.07443425524093719
+    },
+    "object": 0.5568518518518518,
+    "size": 0.8703703703703703,
+    "same_scan": 0.4753703703703704
+   },
+   "after the pulse": {
+    "directions": 24,
+    "location": {
+     "rmse": 0.038809057417119056,
+     "mae": 0.02684769964784846
+    },
+    "location_from_one": {
+     "rmse": 0.05452227963933255,
+     "mae": 0.03247105579147273
+    },
+    "object": 0.175,
+    "size": 0.9199074074074074,
+    "same_scan": 0.2149074074074074
+   }
+  },
+  "at random, the split for size": {
+   "train": 25200,
+   "test": 10800,
+   "twin_in_train": 0.9077777777777778,
+   "always_the_middle": {
+    "rmse": 0.10480765025614608,
+    "mae": 0.09108785887552898
+   },
+   "nearest_known_place": {
+    "rmse": 0.0,
+    "mae": 0.0
+   },
+   "theirs": {
+    "size": {
+     "top1": 0.9468518518518518,
+     "train_top1": 0.9489285714285715
+    }
+   },
+   "whole histogram": {
+    "directions": 29,
+    "location": {
+     "rmse": 0.03443640296859389,
+     "mae": 0.024530422940513608
+    },
+    "location_from_one": {
+     "rmse": 0.0480718699087382,
+     "mae": 0.02863615212607213
+    },
+    "object": 0.4721296296296296,
+    "size": 0.9469444444444445,
+    "same_scan": 0.48842592592592593
+   },
+   "before the pulse": {
+    "directions": 10,
+    "location": {
+     "rmse": 0.08052099570424767,
+     "mae": 0.06447435588976268
+    },
+    "location_from_one": {
+     "rmse": 0.10807384455910826,
+     "mae": 0.08199245949791027
+    },
+    "object": 0.22287037037037036,
+    "size": 0.647962962962963,
+    "same_scan": 0.1673148148148148
+   },
+   "the direct return": {
+    "directions": 13,
+    "location": {
+     "rmse": 0.0849968041686493,
+     "mae": 0.06920811482966252
+    },
+    "location_from_one": {
+     "rmse": 0.11369056005921555,
+     "mae": 0.08708165931285021
+    },
+    "object": 0.3962037037037037,
+    "size": 0.8314814814814815,
+    "same_scan": 0.33296296296296296
+   },
+   "up to bin 69": {
+    "directions": 15,
+    "location": {
+     "rmse": 0.07295529724604381,
+     "mae": 0.0582558680254763
+    },
+    "location_from_one": {
+     "rmse": 0.09751369999795809,
+     "mae": 0.07196991735068942
+    },
+    "object": 0.5314814814814814,
+    "size": 0.8544444444444445,
+    "same_scan": 0.45435185185185184
+   },
+   "after the pulse": {
+    "directions": 24,
+    "location": {
+     "rmse": 0.03852982907849889,
+     "mae": 0.02653010838434125
+    },
+    "location_from_one": {
+     "rmse": 0.054449226667535176,
+     "mae": 0.03265478634556847
+    },
+    "object": 0.17472222222222222,
+    "size": 0.9213888888888889,
+    "same_scan": 0.2075
+   }
+  },
+  "repeats kept together": {
+   "train": 25200,
+   "test": 10800,
+   "twin_in_train": 0.0,
+   "always_the_middle": {
+    "rmse": 0.10528044047385315,
+    "mae": 0.09180883958105374
+   },
+   "nearest_known_place": {
+    "rmse": 0.0,
+    "mae": 0.0
+   },
+   "theirs": {
+    "location": {
+     "rmse": 0.056734858257214305,
+     "mae": 0.03248555617200004,
+     "train_rmse": 0.046550709530007284
+    },
+    "object": {
+     "top1": 0.3748148148148148,
+     "train_top1": 0.42956349206349204
+    },
+    "size": {
+     "top1": 0.9332407407407407,
+     "train_top1": 0.9257539682539683
+    }
+   },
+   "whole histogram": {
+    "directions": 29,
+    "location": {
+     "rmse": 0.037566228551920586,
+     "mae": 0.026900566070317107
+    },
+    "location_from_one": {
+     "rmse": 0.05331601871087773,
+     "mae": 0.03543803144013847
+    },
+    "object": 0.3762962962962963,
+    "size": 0.945462962962963,
+    "same_scan": 0.32407407407407407
+   },
+   "before the pulse": {
+    "directions": 9,
+    "location": {
+     "rmse": 0.08085347377164119,
+     "mae": 0.0647236274065396
+    },
+    "location_from_one": {
+     "rmse": 0.10892177616921887,
+     "mae": 0.08297552176720666
+    },
+    "object": 0.23342592592592593,
+    "size": 0.654537037037037,
+    "same_scan": 0.16694444444444445
+   },
+   "the direct return": {
+    "directions": 14,
+    "location": {
+     "rmse": 0.0860037898739093,
+     "mae": 0.0704626314144683
+    },
+    "location_from_one": {
+     "rmse": 0.1147295216493652,
+     "mae": 0.08839743742438444
+    },
+    "object": 0.42324074074074075,
+    "size": 0.8489814814814814,
+    "same_scan": 0.3575
+   },
+   "up to bin 69": {
+    "directions": 16,
+    "location": {
+     "rmse": 0.0747178098521612,
+     "mae": 0.05989450751449883
+    },
+    "location_from_one": {
+     "rmse": 0.09944233019257256,
+     "mae": 0.07427475707982442
+    },
+    "object": 0.5662037037037037,
+    "size": 0.8721296296296296,
+    "same_scan": 0.48787037037037034
+   },
+   "after the pulse": {
+    "directions": 24,
+    "location": {
+     "rmse": 0.03958646156159446,
+     "mae": 0.027630181013303425
+    },
+    "location_from_one": {
+     "rmse": 0.05642407466700515,
+     "mae": 0.03544757801510067
+    },
+    "object": 0.11648148148148148,
+    "size": 0.9207407407407407,
+    "same_scan": 0.09981481481481481
+   }
+  },
+  "places held out": {
+   "train": 25200,
+   "test": 10800,
+   "twin_in_train": 0.0,
+   "always_the_middle": {
+    "rmse": 0.10934100314583234,
+    "mae": 0.09394716036355011
+   },
+   "nearest_known_place": {
+    "rmse": 0.024395052756393445,
+    "mae": 0.018226469790371357
+   },
+   "theirs": {
+    "location": {
+     "rmse": 0.04947176062916444,
+     "mae": 0.036702302694320676,
+     "train_rmse": 0.04722146069926533
+    },
+    "object": {
+     "top1": 0.35009259259259257,
+     "train_top1": 0.3882936507936508
+    },
+    "size": {
+     "top1": 0.917037037037037,
+     "train_top1": 0.9240873015873016
+    }
+   },
+   "whole histogram": {
+    "directions": 29,
+    "location": {
+     "rmse": 0.04514653388495004,
+     "mae": 0.03480163893620652
+    },
+    "location_from_one": {
+     "rmse": 0.059483920104893444,
+     "mae": 0.0446279261950728
+    },
+    "object": 0.44351851851851853,
+    "size": 0.9235185185185185,
+    "same_scan": 0.37203703703703705
+   },
+   "before the pulse": {
+    "directions": 9,
+    "location": {
+     "rmse": 0.08559381472533788,
+     "mae": 0.0691619917545232
+    },
+    "location_from_one": {
+     "rmse": 0.11111310339216028,
+     "mae": 0.08537823113352758
+    },
+    "object": 0.2351851851851852,
+    "size": 0.6386111111111111,
+    "same_scan": 0.17175925925925925
+   },
+   "the direct return": {
+    "directions": 14,
+    "location": {
+     "rmse": 0.08985731657758915,
+     "mae": 0.07370014456870752
+    },
+    "location_from_one": {
+     "rmse": 0.1173343880892015,
+     "mae": 0.09069452043242614
+    },
+    "object": 0.4299074074074074,
+    "size": 0.8456481481481481,
+    "same_scan": 0.36092592592592593
+   },
+   "up to bin 69": {
+    "directions": 16,
+    "location": {
+     "rmse": 0.07865760066980527,
+     "mae": 0.06340562872439726
+    },
+    "location_from_one": {
+     "rmse": 0.10149389850370392,
+     "mae": 0.07644611530116167
+    },
+    "object": 0.5644444444444444,
+    "size": 0.8627777777777778,
+    "same_scan": 0.4849074074074074
+   },
+   "after the pulse": {
+    "directions": 24,
+    "location": {
+     "rmse": 0.04872204269117803,
+     "mae": 0.0374116312581828
+    },
+    "location_from_one": {
+     "rmse": 0.06443795742886788,
+     "mae": 0.04777624623245044
+    },
+    "object": 0.1512037037037037,
+    "size": 0.890462962962963,
+    "same_scan": 0.12027777777777778
+   }
+  },
+  "shapes held out": {
+   "train": 25200,
+   "test": 10800,
+   "twin_in_train": 0.0,
+   "always_the_middle": {
+    "rmse": 0.10464743965800398,
+    "mae": 0.09100585550588329
+   },
+   "nearest_known_place": {
+    "rmse": 0.0,
+    "mae": 0.0
+   },
+   "theirs": {
+    "location": {
+     "rmse": 0.04278126553373228,
+     "mae": 0.03134462459771722,
+     "train_rmse": 0.04833611504083996
+    },
+    "size": {
+     "top1": 0.8900925925925925,
+     "train_top1": 0.9271428571428572
+    }
+   },
+   "whole histogram": {
+    "directions": 29,
+    "location": {
+     "rmse": 0.0393850817273839,
+     "mae": 0.028311495519779063
+    },
+    "location_from_one": {
+     "rmse": 0.05445401552350676,
+     "mae": 0.034784427102776065
+    },
+    "object": 0.0,
+    "size": 0.9043518518518519,
+    "same_scan": 0.0
+   },
+   "before the pulse": {
+    "directions": 9,
+    "location": {
+     "rmse": 0.08418815274521023,
+     "mae": 0.06710742033280498
+    },
+    "location_from_one": {
+     "rmse": 0.11269047426750148,
+     "mae": 0.08623191620038857
+    },
+    "object": 0.0,
+    "size": 0.5518518518518518,
+    "same_scan": 0.0
+   },
+   "the direct return": {
+    "directions": 14,
+    "location": {
+     "rmse": 0.08961870564850485,
+     "mae": 0.07358604331930502
+    },
+    "location_from_one": {
+     "rmse": 0.12157454333106407,
+     "mae": 0.09464576687756947
+    },
+    "object": 0.0,
+    "size": 0.6749074074074074,
+    "same_scan": 0.0
+   },
+   "up to bin 69": {
+    "directions": 16,
+    "location": {
+     "rmse": 0.08219540361636372,
+     "mae": 0.06610365601232215
+    },
+    "location_from_one": {
+     "rmse": 0.11097305156365761,
+     "mae": 0.0846180070166339
+    },
+    "object": 0.0,
+    "size": 0.6841666666666667,
+    "same_scan": 0.0
+   },
+   "after the pulse": {
+    "directions": 24,
+    "location": {
+     "rmse": 0.039672797355541016,
+     "mae": 0.028196249558802726
+    },
+    "location_from_one": {
+     "rmse": 0.0553453831162716,
+     "mae": 0.034685758503836484
+    },
+    "object": 0.0,
+    "size": 0.9027777777777778,
+    "same_scan": 0.0
+   }
+  },
+  "4 inch to 8 inch": {
+   "train": 18000,
+   "test": 18000,
+   "twin_in_train": 0.0,
+   "always_the_middle": {
+    "rmse": 0.10464743965800398,
+    "mae": 0.09100585550588329
+   },
+   "nearest_known_place": {
+    "rmse": 0.0,
+    "mae": 0.0
+   },
+   "theirs": {
+    "location": {
+     "rmse": 0.047702122553028393,
+     "mae": 0.03366773732999961,
+     "train_rmse": 0.05161438185761255
+    },
+    "object": {
+     "top1": 0.042,
+     "train_top1": 0.324
+    }
+   },
+   "whole histogram": {
+    "directions": 23,
+    "location": {
+     "rmse": 0.05568857213108901,
+     "mae": 0.04183182043949535
+    },
+    "location_from_one": {
+     "rmse": 0.06543878688913998,
+     "mae": 0.04506934450187237
+    },
+    "object": 0.03338888888888889,
+    "size": 0.0,
+    "same_scan": 0.0
+   },
+   "before the pulse": {
+    "directions": 9,
+    "location": {
+     "rmse": 0.08336959853357405,
+     "mae": 0.06610811692249602
+    },
+    "location_from_one": {
+     "rmse": 0.11102847389289054,
+     "mae": 0.08491424753577181
+    },
+    "object": 0.03894444444444444,
+    "size": 0.0,
+    "same_scan": 0.0
+   },
+   "the direct return": {
+    "directions": 13,
+    "location": {
+     "rmse": 0.0892534573507517,
+     "mae": 0.0727603569445589
+    },
+    "location_from_one": {
+     "rmse": 0.120512107172134,
+     "mae": 0.0932779874587812
+    },
+    "object": 0.023,
+    "size": 0.0,
+    "same_scan": 0.0
+   },
+   "up to bin 69": {
+    "directions": 14,
+    "location": {
+     "rmse": 0.08185956955278546,
+     "mae": 0.06491622916992051
+    },
+    "location_from_one": {
+     "rmse": 0.10956844019380466,
+     "mae": 0.08320552362883263
+    },
+    "object": 0.025611111111111112,
+    "size": 0.0,
+    "same_scan": 0.0
+   },
+   "after the pulse": {
+    "directions": 19,
+    "location": {
+     "rmse": 0.0568386859048432,
+     "mae": 0.04283345799755922
+    },
+    "location_from_one": {
+     "rmse": 0.06537075252016751,
+     "mae": 0.044864514908311004
+    },
+    "object": 0.041055555555555553,
+    "size": 0.0,
+    "same_scan": 0.0
+   }
+  }
+ }
+}
